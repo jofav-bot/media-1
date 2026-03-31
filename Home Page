@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+</head>
+<body>
+    <header>
+        <h1><b>Welcome to My Project</b></h1>
+    </header>
+
+    <marquee>Welcome to my website! Enjoy exploring the different HTML features.</marquee>
+
+    <nav>
+        <p>
+            <a href="multimedia.html">Multimedia Page</a> | 
+            <a href="lists.html">Lists Page</a> | 
+            <a href="tables.html">Tables Page</a> | 
+            <a href="frames.html">Frames Page</a> | 
+            <a href="form.html">Forms Page</a>
+        </p>
+    </nav>
+
+    <hr>
+
+    <h3>Text Formatting Showcase:</h3>
+    <p>1. This is <tt>teletype text</tt> using the TT tag.</p>
+    <p>2. This is <strike>strikethrough text</strike>.</p>
+    <p>3. Chemical formula: H<sub>2</sub>O (using subscript).</p>
+    <p>4. Math equation: E = mc<sup>2</sup> (using superscript).</p>
+    <p>5. This is <big>big text</big> and this is <small>small text</small>.</p>
+    <p>6. <i>This text is italicized.</i></p>
+    <p>7. <strong>This text is strongly emphasized.</strong></p>
+    <p>8. <font color="blue" face="Arial">This text uses the font tag.</font></p>
+
+    <h3>Special Characters:</h3>
+    <p>Copyright Symbol: &copy; (using &amp;copy;)</p>
+    <p>Registered Trademark: &reg; (using &amp;reg;)</p>
+    <p>Copyright (Numeric): &#169; (using &amp;#169;)</p>
+    <p>Ampersand: &amp; | Less than: &lt; | Greater than: &gt;</p>
+
+</body>
+</html>
